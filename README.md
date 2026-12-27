@@ -9,7 +9,9 @@ forecast, copy its neighbour or quietly break, and every one of those screens st
 PayTruth joins four things that usually live apart: **what miners answered, what really happened, what they were paid,
 and what a free public method would have said**. Then it gives a verdict you can put in CI.
 
-![Report for SN50's 24-hour crypto pot](docs/report.png)
+[![Watch the two-minute demo](docs/demo.jpg)](https://github.com/Amzat19/paytruth/blob/main/docs/demo.mp4)
+
+**[Watch the two-minute demo](https://github.com/Amzat19/paytruth/blob/main/docs/demo.mp4)** (narrated by a computer voice, with captions).
 
 ## Try it in a minute, offline
 
@@ -21,7 +23,11 @@ python -m pip install .
 paytruth check examples/sn50-24h-crypto.npz --html report.html
 ```
 
-That checks 1.8 million real SN50 forecasts from 346 miners against the prices that followed. Then break some miners
+That checks 1.8 million real SN50 forecasts from 346 miners against the prices that followed. It writes this report:
+
+![Report for SN50's 24-hour crypto pot](docs/report.png)
+
+Then break some miners
 on purpose and see what gets caught (about 30 seconds):
 
 ```bash

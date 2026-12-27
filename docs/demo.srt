@@ -1,0 +1,95 @@
+1
+00:00:00,450 --> 00:00:04,020
+On Bittensor, subnets pay miners for useful work.
+
+2
+00:00:04,170 --> 00:00:08,929
+The chain shows who is active and who gets paid. It can't show who was right.
+
+3
+00:00:09,079 --> 00:00:15,404
+So a miner can resell a free forecast, copy a neighbour, or quietly break, and still look healthy.
+
+4
+00:00:16,304 --> 00:00:18,219
+PayTruth shows the difference.
+
+5
+00:00:18,369 --> 00:00:25,497
+It joins four things: what miners answered, what really happened, what they were paid, and what a free method would have said.
+
+6
+00:00:26,397 --> 00:00:32,259
+Take Subnet 50, where miners forecast prices. On the chain, every check is green.
+
+7
+00:00:33,159 --> 00:00:38,176
+Now one PayTruth command, covering 1.8 million real forecasts.
+
+8
+00:00:38,326 --> 00:00:42,417
+The scores ship with the tool, so anyone can repeat this offline.
+
+9
+00:00:43,317 --> 00:00:49,822
+In the 24-hour crypto pot, only 24 percent of pay went to miners proven better than free.
+
+10
+00:00:49,972 --> 00:00:52,887
+For 62 percent, the evidence can't tell.
+
+11
+00:00:53,787 --> 00:00:58,633
+Each line is a paid miner. Blue is proven better. Grey could still be luck.
+
+12
+00:00:58,783 --> 00:01:03,422
+That is not an accusation. It's a question the team can now look into.
+
+13
+00:01:04,322 --> 00:01:09,681
+The subnet's other three views look much stronger, at 72 to 88 percent.
+
+14
+00:01:09,831 --> 00:01:13,526
+So PayTruth can confirm good pay, as well as question it.
+
+15
+00:01:14,426 --> 00:01:21,270
+But can you trust the alarms? PayTruth breaks real miners' data on purpose, and counts what it catches.
+
+16
+00:01:21,420 --> 00:01:29,152
+Resold, copied and stuck answers were all caught by day three. Big quality drops, in 20 of 24 tests.
+
+17
+00:01:29,302 --> 00:01:32,461
+Nothing was caught on day one, and the docs say so.
+
+18
+00:01:33,361 --> 00:01:41,696
+We tested ourselves, too. In simulations where no miner had any skill, our first version made a false claim about half the time.
+
+19
+00:01:41,846 --> 00:01:45,145
+We found the cause, fixed it, and published the correction.
+
+20
+00:01:46,045 --> 00:01:49,817
+For your own subnet, add one line after you score an answer.
+
+21
+00:01:49,967 --> 00:01:53,969
+Then run the check by hand, or automatically on every change.
+
+22
+00:01:54,119 --> 00:01:58,224
+This toy subnet pays most to a miner with no edge, so it fails.
+
+23
+00:01:59,124 --> 00:02:05,171
+PayTruth is free, open source, and read-only. It never asks for a wallet or a key.
+
+24
+00:02:05,321 --> 00:02:06,887
+Know what you're paying for.
