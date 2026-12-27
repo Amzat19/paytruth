@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PayTruth: SN18 2m temperature</title><style>
+:root{color-scheme:light;--page:#f6f7f8;--card:#fff;--ink:#191919;--soft:#666;--line:#e3e5e8;
+--proven:#257de0;--unproven:#9aa1a9;--thin:#d3d7db;--worse:#f47230;--good:#0aac23;--warn:#fbb315;--bad:#dc3c3d}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--page:#111;--card:#191919;--ink:#efefef;--soft:#9c9c9c;
+--line:#333;--proven:#338ced;--unproven:#858c94;--thin:#4a4f55;--worse:#e76624}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);
+font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:940px;margin:0 auto;padding:40px 20px 64px}h1{font-size:32px;line-height:1.2;margin:4px 0 8px;text-wrap:balance}
+h2{font-size:19px;margin:0 0 4px}p{margin:0 0 12px;max-width:70ch}.soft{color:var(--soft)}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;margin-top:18px}
+.tag{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px;white-space:nowrap}
+.dot{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:12px;font-weight:700;color:#191919}
+.pass{background:var(--good)}.warn{background:var(--warn)}.fail{background:var(--bad);color:#fff}.unknown{background:var(--thin)}
+.bar{display:flex;gap:2px;height:28px;margin:14px 0 12px}.bar i{border-radius:4px;min-width:3px}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px}.key b{font-variant-numeric:tabular-nums}
+.sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px}
+.proven{background:var(--proven)}.unproven{background:var(--unproven)}.thin{background:var(--thin)}.worse{background:var(--worse)}
+.check{display:grid;grid-template-columns:92px 1fr;gap:4px 14px;padding:14px 0;border-top:1px solid var(--line)}
+.check:first-of-type{border-top:0}.check h3{font-size:16px;margin:0}.check p{margin:2px 0 0;font-size:15px}
+.scroll{overflow-x:auto}.swipe{display:none}svg{display:block;width:100%;min-width:640px;height:auto}svg text{fill:var(--ink);font-size:13px}
+svg .t{fill:var(--soft);font-size:12px}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+td.n,th.n{text-align:right}summary{cursor:pointer;font-weight:600}
+#tip{position:fixed;display:none;pointer-events:none;background:var(--ink);color:var(--card);padding:8px 10px;border-radius:6px;font-size:13px;max-width:300px;z-index:2}
+code{font:13px ui-monospace,Consolas,monospace}@media(max-width:700px){.swipe{display:inline}}@media(max-width:560px){.check{grid-template-columns:1fr}h1{font-size:26px}}
+</style></head><body><main><p class="soft">PayTruth report: SN18 2m temperature</p><h1>What was served beats the free alternative</h1><p class="soft">896 answers from 7 miners over 896 tasks, 2026-11-17 to 2026-12-14.</p><p><strong>Read this first.</strong> Only the winning miner&#x27;s forecast is published for each run, so this judges what customers were served, not how pay is split between miners. The free forecast is used as it comes, with no local correction, which would narrow the gap. Eight places are a sample, not the whole globe.</p><section><h2>What a chain-only monitor sees</h2><p class="soft">Subnet 18 at block 9815843. None of this says whether an answer was right.</p><div class="check"><div><span class="tag"><span class="dot pass">✓</span>Pass</span></div><div><h3>Validators setting weights</h3><p class="soft">6 of 7 permitted set them in the last 7,200 blocks, about 1 day</p></div></div><div class="check"><div><span class="tag"><span class="dot pass">✓</span>Pass</span></div><div><h3>Miners earning</h3><p class="soft">35 with incentive above zero</p></div></div><div class="check"><div><span class="tag"><span class="dot warn">!</span>Warn</span></div><div><h3>Pay is spread out</h3><p class="soft">largest share 59.7%</p></div></div></section><section><h2>Checks</h2><div class="check"><div><span class="tag"><span class="dot pass">✓</span>Pass</span></div><div><h3>What the subnet serves beats the free baseline <code class="soft">PT003</code></h3><p class="soft">Served answers scored +0.3877 (degrees C less error) against the baseline (95% interval +0.2847 to +0.4908) and were better on 63.6% of tasks.</p></div></div></section><section><h2>How to read this</h2><p><strong>Baseline:</strong> ECMWF IFS 0.25 degree open forecast, same run.</p><p><strong>Pay:</strong> on-chain incentive when this was run.</p><p>Uncertainty is measured over 72-hour blocks, because answers judged by overlapping outcomes are right or wrong together. Verdicts are corrected for testing many miners at once (false discovery rate 5.0%). “Can't tell” means the evidence is not strong enough either way. It does not mean a miner is bad, and nothing here shows intent.</p></section></main><div id="tip"></div><script>
+const tip=document.getElementById('tip');document.querySelectorAll('[data-tip]').forEach(e=>{
+const show=ev=>{tip.textContent=e.dataset.tip;tip.style.display='block';const r=e.getBoundingClientRect();
+const x=ev.clientX||r.left+r.width/2,y=ev.clientY||r.top;
+tip.style.left=Math.max(8,Math.min(x+14,innerWidth-tip.offsetWidth-8))+'px';tip.style.top=Math.max(8,y-tip.offsetHeight-10)+'px'};
+e.addEventListener('mousemove',show);e.addEventListener('focus',show);
+for(const n of ['mouseleave','blur'])e.addEventListener(n,()=>tip.style.display='none')});
+</script></body></html>

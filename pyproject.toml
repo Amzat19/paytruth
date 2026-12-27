@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "paytruth"
+version = "0.1.0"
+description = "Is your Bittensor subnet paying for answers that turned out to be right?"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Amzat" }]
+keywords = ["bittensor", "subnet", "validator", "evaluation", "monitoring"]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+sn50 = ["pyarrow>=15"]
+dev = ["pytest>=8", "ruff>=0.6", "pyarrow>=15"]
+
+[project.scripts]
+paytruth = "paytruth.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/paytruth"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["live: needs the network (public, read-only endpoints)"]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+line-length = 170
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["S310", "S311", "UP017"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]

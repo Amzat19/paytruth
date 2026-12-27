@@ -1,0 +1,8 @@
+# Copy to paytruth.toml in the folder where you run the command. Every line is optional.
+[policy]
+goal = "accuracy"        # "information" if you pay for new information, so the blend test decides
+proven_pay_warn = 0.70   # warn below this share of pay going to miners proven better than free
+proven_pay_fail = 0.50   # fail below this
+worse_pay_fail = 0.05    # fail when more than this goes to miners proven worse than free
+recent_hours = 72        # how far back the copy, repeat and free-copy checks look
+# block_hours = 48       # default: a day, or twice the outcome window if that is longer

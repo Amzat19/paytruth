@@ -1,0 +1,30 @@
+name: PayTruth
+description: Check that a Bittensor subnet pays for answers that turned out to be right
+inputs:
+  source:
+    description: Ledger file, or an adapter with its options, e.g. "sn50 pot=1h days=14"
+    required: true
+  args:
+    description: Extra arguments, e.g. "--pay chain:18 --horizon 24 --strict"
+    default: ""
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install
+      shell: bash
+      run: python -m pip install --quiet "${GITHUB_ACTION_PATH}[sn50]"
+    - name: Check pay against outcomes
+      shell: bash
+      env:
+        PT_SOURCE: ${{ inputs.source }}
+        PT_ARGS: ${{ inputs.args }}
+      run: |
+        read -ra src <<< "$PT_SOURCE"
+        read -ra extra <<< "$PT_ARGS"
+        code=0
+        paytruth check "${src[@]}" "${extra[@]}" --markdown paytruth.md --html paytruth.html || code=$?
+        [ -f paytruth.md ] && cat paytruth.md >> "$GITHUB_STEP_SUMMARY"
+        exit $code

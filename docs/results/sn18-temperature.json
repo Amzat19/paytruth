@@ -1,0 +1,86 @@
+{
+  "schema": "paytruth-report/1",
+  "status": "pass",
+  "summary": {
+    "mode": "served",
+    "rounds": 896,
+    "answers": 896,
+    "miners": 7,
+    "paid_miners": 35,
+    "time_blocks": 10,
+    "horizon_declared": true,
+    "start": 1794873600,
+    "end": 1797206400
+  },
+  "checks": [
+    {
+      "id": "PT003",
+      "title": "What the subnet serves beats the free baseline",
+      "status": "pass",
+      "detail": "Served answers scored +0.3877 (degrees C less error) against the baseline (95% interval +0.2847 to +0.4908) and were better on 63.6% of tasks.",
+      "data": {
+        "mean": 0.3877232136645549,
+        "low": 0.28468774582298445,
+        "high": 0.4907586815061254,
+        "better_share": 0.6361607142857143
+      }
+    }
+  ],
+  "miners": [],
+  "policy": {
+    "goal": "auto",
+    "alpha": 0.05,
+    "block_hours": 72.0,
+    "min_blocks": 6,
+    "min_presence": 0.25,
+    "proven_pay_warn": 0.7,
+    "proven_pay_fail": 0.5,
+    "worse_pay_warn": 0.01,
+    "worse_pay_fail": 0.05,
+    "clone_overlap": 0.5,
+    "clone_pay_warn": 0.02,
+    "clone_pay_fail": 0.1,
+    "frozen_share": 0.5,
+    "recent_hours": 72.0,
+    "broken_pay_warn": 0.02,
+    "broken_pay_fail": 0.1,
+    "hug_ratio": 0.55,
+    "hug_pay_warn": 0.02,
+    "hug_pay_fail": 0.1
+  },
+  "meta": {
+    "source": "SN18 2m temperature",
+    "unit": "degrees C less error",
+    "horizon_hours": 36,
+    "netuid": 18,
+    "score_kind": "negative absolute error, degrees C",
+    "first_day": "2026-11-17",
+    "last_day": "2026-12-14",
+    "runs_found": 28,
+    "pay_source": "on-chain incentive when this was run",
+    "baseline": "ECMWF IFS 0.25 degree open forecast, same run",
+    "caution": "Only the winning miner's forecast is published for each run, so this judges what customers were served, not how pay is split between miners. The free forecast is used as it comes, with no local correction, which would narrow the gap. Eight places are a sample, not the whole globe.",
+    "dropped_rows": 0,
+    "chain_view": {
+      "netuid": 18,
+      "block": 9815843,
+      "checks": [
+        {
+          "name": "validators setting weights",
+          "ok": true,
+          "detail": "6 of 7 permitted set them in the last 7,200 blocks, about 1 day"
+        },
+        {
+          "name": "miners earning",
+          "ok": true,
+          "detail": "35 with incentive above zero"
+        },
+        {
+          "name": "pay is spread out",
+          "ok": false,
+          "detail": "largest share 59.7%"
+        }
+      ]
+    }
+  }
+}

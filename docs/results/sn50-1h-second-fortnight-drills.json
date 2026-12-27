@@ -1,0 +1,296 @@
+{
+  "victims": [
+    {
+      "miner": "miner-001",
+      "pay": 0.114604
+    },
+    {
+      "miner": "miner-002",
+      "pay": 0.094473
+    },
+    {
+      "miner": "miner-004",
+      "pay": 0.064121
+    },
+    {
+      "miner": "miner-005",
+      "pay": 0.05673
+    },
+    {
+      "miner": "miner-006",
+      "pay": 0.054022
+    },
+    {
+      "miner": "miner-007",
+      "pay": 0.05202
+    }
+  ],
+  "results": [
+    {
+      "fault": "free-copy",
+      "what": "returns the free baseline's answer instead of its own work",
+      "days": 1,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 0
+      }
+    },
+    {
+      "fault": "free-copy",
+      "what": "returns the free baseline's answer instead of its own work",
+      "days": 2,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 0
+      }
+    },
+    {
+      "fault": "free-copy",
+      "what": "returns the free baseline's answer instead of its own work",
+      "days": 3,
+      "victims": 6,
+      "caught": {
+        "quality": 6,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 6,
+        "any": 6
+      }
+    },
+    {
+      "fault": "free-copy",
+      "what": "returns the free baseline's answer instead of its own work",
+      "days": 5,
+      "victims": 6,
+      "caught": {
+        "quality": 5,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 6,
+        "any": 6
+      }
+    },
+    {
+      "fault": "free-copy",
+      "what": "returns the free baseline's answer instead of its own work",
+      "days": 7,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 5,
+        "any": 5
+      }
+    },
+    {
+      "fault": "clone",
+      "what": "returns another miner's answers, byte for byte",
+      "days": 1,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 0
+      }
+    },
+    {
+      "fault": "clone",
+      "what": "returns another miner's answers, byte for byte",
+      "days": 2,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 6,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 6
+      }
+    },
+    {
+      "fault": "clone",
+      "what": "returns another miner's answers, byte for byte",
+      "days": 3,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 6,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 6
+      }
+    },
+    {
+      "fault": "clone",
+      "what": "returns another miner's answers, byte for byte",
+      "days": 5,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 6,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 6
+      }
+    },
+    {
+      "fault": "clone",
+      "what": "returns another miner's answers, byte for byte",
+      "days": 7,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 6,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 6
+      }
+    },
+    {
+      "fault": "stale",
+      "what": "keeps sending one old answer",
+      "days": 1,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 0
+      }
+    },
+    {
+      "fault": "stale",
+      "what": "keeps sending one old answer",
+      "days": 2,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 6,
+        "hugs": 0,
+        "any": 6
+      }
+    },
+    {
+      "fault": "stale",
+      "what": "keeps sending one old answer",
+      "days": 3,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 6,
+        "hugs": 0,
+        "any": 6
+      }
+    },
+    {
+      "fault": "stale",
+      "what": "keeps sending one old answer",
+      "days": 5,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 6,
+        "hugs": 0,
+        "any": 6
+      }
+    },
+    {
+      "fault": "stale",
+      "what": "keeps sending one old answer",
+      "days": 7,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 6,
+        "hugs": 0,
+        "any": 6
+      }
+    },
+    {
+      "fault": "degraded",
+      "what": "answers as badly as the weakest tenth of the field",
+      "days": 1,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 0
+      }
+    },
+    {
+      "fault": "degraded",
+      "what": "answers as badly as the weakest tenth of the field",
+      "days": 2,
+      "victims": 6,
+      "caught": {
+        "quality": 0,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 0
+      }
+    },
+    {
+      "fault": "degraded",
+      "what": "answers as badly as the weakest tenth of the field",
+      "days": 3,
+      "victims": 6,
+      "caught": {
+        "quality": 6,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 6
+      }
+    },
+    {
+      "fault": "degraded",
+      "what": "answers as badly as the weakest tenth of the field",
+      "days": 5,
+      "victims": 6,
+      "caught": {
+        "quality": 5,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 5
+      }
+    },
+    {
+      "fault": "degraded",
+      "what": "answers as badly as the weakest tenth of the field",
+      "days": 7,
+      "victims": 6,
+      "caught": {
+        "quality": 6,
+        "copy": 0,
+        "frozen": 0,
+        "hugs": 0,
+        "any": 6
+      }
+    }
+  ],
+  "chain_view": "unchanged in every drill: pay and activity are held at their real values",
+  "false_alarms": {
+    "worlds": 200,
+    "worlds_with_any_claim": 0.0,
+    "average_pay_wrongly_called_proven": 0.0
+  }
+}
